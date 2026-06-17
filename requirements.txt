@@ -1,0 +1,14 @@
+absl-py==2.4.0
+numpy==2.4.6
+pandas==3.0.3
+jax[cuda12]==0.9.1
+jaxlib==0.9.1
+flax==0.12.6
+ml-collections==1.1.0
+tensorflow==2.21.0
+etils==1.14.0
+google-genai==2.8.0
+gemma==4.0.1
+kauldron==1.4.3
+optax==0.2.8
+orbax-checkpoint==0.12.0
