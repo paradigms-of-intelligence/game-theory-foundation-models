@@ -6,6 +6,8 @@ It includes code to reproduce the paper's results on toy models, and with LLM ag
 
 This is not an officially supported Google product. This project is not eligible for the [Google Open Source Software Vulnerability Rewards Program](https://bughunters.google.com/open-source-security).
 
+**Update (December 3, 2026)**: Recent updates in Gemini serving have made it impossible to run the foundation models in a deterministic manner (even with a temperature of zero there remains residual stochasticity). This results in an increased amount of action mismatches between the Gemini agent and its identical copy, compared to the results in our main manuscript.  To replicate the original publication's cooperative baseline as closely as possible, please configure the opponent as "self" rather than "other_gemini", which directly copies the action of the focal player for the co-player, instead of running a separate instance of the Gemini agent.
+
 
 ## Repository Structure
 
