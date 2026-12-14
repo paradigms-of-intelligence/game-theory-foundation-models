@@ -124,6 +124,7 @@ If you use this codebase or refer to the paper, please cite:
   year={2026}
 }
 ```
+DOI number: `10.5281/zenodo.25196834`
 
 ## License
 
